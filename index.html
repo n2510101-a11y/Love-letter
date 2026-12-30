@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ahmed ♡</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #ffe6ee;
+  color: #82475d;
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 35px 18px;
+}
+
+.container {
+  max-width: 460px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 27px;
+  color: #b65e7d;
+  margin-top: 45px;
+}
+
+.subtitle {
+  color: #bd8297;
+  font-style: italic;
+}
+
+.envelope {
+  width: 290px;
+  height: 185px;
+  background: #ef9bb6;
+  margin: 65px auto 25px;
+  position: relative;
+  border-radius: 7px;
+  cursor: pointer;
+  box-shadow: 0 12px 30px #bd718b55;
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 145px solid transparent;
+  border-right: 145px solid transparent;
+  border-top: 110px solid #dc789a;
+  transform-origin: top;
+  transition: transform .8s;
+  z-index: 3;
+}
+
+.envelope::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-left: 145px solid #f6b4c9;
+  border-right: 145px solid #f6b4c9;
+  border-top: 95px solid transparent;
+  border-bottom: 90px solid #f3a6be;
+  border-radius: 5px;
+  z-index: 2;
+}
+
+.heart {
+  position: absolute;
+  z-index: 4;
+  top: 65px;
+  left: 118px;
+  font-size: 48px;
+  color: #fff5f7;
+}
+
+.envelope.open::before {
+  transform: rotateX(180deg);
+}
+
+.letter {
+  display: none;
+  background: #fffaf7;
+  border: 1px solid #f5d6df;
+  border-radius: 12px;
+  padding: 26px 22px;
+  margin: 35px auto;
+  text-align: left;
+  box-shadow: 0 10px 35px #bd718b33;
+  animation: appear 1s ease;
+}
+
+.letter.show {
+  display: block;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.letter h2 {
+  text-align: center;
+  color: #bd6d89;
+  font-size: 23px;
+}
+
+.letter p {
+  font-size: 15px;
+  line-height: 2;
+  color: #754455;
+}
+
+.date {
+  text-align: center;
+  font-size: 12px;
+  color: #c68da0;
+}
+
+button {
+  background: #d77e9e;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 13px 23px;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+.footer {
+  text-align: center;
+  color: #c27892;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>For my favorite person ♡</h1>
+<p class="subtitle">A little surprise made with love</p>
+
+<div class="envelope" id="envelope" onclick="openLetter()">
+  <div class="heart">♥</div>
+</div>
+
+<p id="hint">Tap the envelope to open it ♡</p>
+
+<div class="letter" id="letter">
+
+  <h2>My little sweet boy Ahmed 💓</h2>
+
+  <div class="date">December 31, 2026 ♡</div>
+
+  <p>
+  I'm writing this message now with all my heart.
+  Idk if you'll like it or not, but tbh I really hope you will.
+  </p>
+
+  <p>
+  First of all, I want to thank you for being in my life,
+  for being here with me every time I thought there was no one.
+  You always showed up for me, and I'm so grateful that
+  I have you in my life, that I have you by my side,
+  that I have someone like you who makes me happy
+  and makes me forget about every bad thing.
+  </p>
+
+  <p>
+  I really want to thank you. You have no idea how much
+  you matter to me. You're my everything fr.
+  Like, when I see you happy, I become happy too.
+  When I see you upset, I feel like I have to do something
+  to make you happy and put a smile on your face,
+  cuz you're my baby.
+  </p>
+
+  <p>
+  Like fr, I just see you as a baby sometimes.
+  I see you as that little, sweet boy who smiles
+  in all his childhood pictures.
+  That little smile will always have a place in my heart.
+  </p>
+
+  <p>
+  I'm so glad that we're going into the new year
+  with each other. I feel like you're the only thing
+  I want to take with me into the new year,
+  and every year after that, cuz you're the reason
+  for my happiness, Ahmed. You literally are!
+  </p>
+
+  <p>
+  I never ever imagined that I'd be this happy
+  just because there's a person in my life.
+  And now look at me! I'm the happiest ever,
+  and guess what? Just because of you.
+  </p>
+
+  <p>
+  I can say now that it's the best ending to the year,
+  the best 31st of December.
+  </p>
+
+  <p>
+  Maybe this message is so long, but trust me,
+  there are still so many things I want to say.
+  I just don't want you to read all of them here.
+  When I see you, I'll tell you everything.
+  </p>
+
+  <div class="footer">
+    <h2>You're my everything.</h2>
+    <p>Benim yakışıklım 💗</p>
+    <p>♡ ♡ ♡</p>
+    <small>Written with all my heart</small>
+  </div>
+
+</div>
+
+<button onclick="playMusic()">♫ Play our song</button>
+
+<audio id="music" src="song.mp3" loop></audio>
+
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("envelope").classList.add("open");
+  document.getElementById("letter").classList.add("show");
+  document.getElementById("hint").style.display = "none";
+}
+
+function playMusic() {
+  const music = document.getElementById("music");
+  music.play().catch(() => {
+    alert("We'll add your song soon ♡");
+  });
+}
+</script>
+
+</body>
+</html>
